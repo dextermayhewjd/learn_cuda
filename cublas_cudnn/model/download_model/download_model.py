@@ -9,4 +9,3 @@ local_dir = snapshot_download(
     resume_download=True
 )
 print("Saved to:", local_dir)
-# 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
