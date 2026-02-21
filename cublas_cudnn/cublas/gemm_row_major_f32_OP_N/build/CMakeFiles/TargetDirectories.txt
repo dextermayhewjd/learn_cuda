@@ -1,0 +1,3 @@
+/home/fredkeira/projects/learn_cuda&triton/cublas_cudnn/cublas/gemm_row_major_f32/build/CMakeFiles/row_major_gemm.dir
+/home/fredkeira/projects/learn_cuda&triton/cublas_cudnn/cublas/gemm_row_major_f32/build/CMakeFiles/edit_cache.dir
+/home/fredkeira/projects/learn_cuda&triton/cublas_cudnn/cublas/gemm_row_major_f32/build/CMakeFiles/rebuild_cache.dir

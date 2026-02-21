@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/fredkeira/projects/learn_cuda&triton/cublas_cudnn/cublas/gemm_row_major_f32/build",
+  "command": "/usr/local/cuda/bin/nvcc -forward-unknown-to-host-compiler -isystem /usr/local/cuda/targets/x86_64-linux/include -g -std=c++17 \"--generate-code=arch=compute_75,code=[compute_75,sm_75]\" -x cu -c \"/home/fredkeira/projects/learn_cuda&triton/cublas_cudnn/cublas/gemm_row_major_f32/main.cu\" -o CMakeFiles/row_major_gemm.dir/main.cu.o",
+  "file": "/home/fredkeira/projects/learn_cuda&triton/cublas_cudnn/cublas/gemm_row_major_f32/main.cu",
+  "output": "CMakeFiles/row_major_gemm.dir/main.cu.o"
+}
+]

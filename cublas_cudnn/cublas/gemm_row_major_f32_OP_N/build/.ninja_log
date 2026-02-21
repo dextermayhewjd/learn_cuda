@@ -1,0 +1,4 @@
+# ninja log v5
+1	1059	1771645023971025889	CMakeFiles/row_major_gemm.dir/main.cu.o	4613c52da8680bfc
+1	1083	1771645075887296315	CMakeFiles/row_major_gemm.dir/main.cu.o	4613c52da8680bfc
+1083	1121	1771645075935710297	row_major_gemm	554b17fdd4a15ec2
