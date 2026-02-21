@@ -1,0 +1,3 @@
+/home/fredkeira/projects/learn_cuda&triton/cublas_cudnn/cublas/matrix_layout/build/CMakeFiles/matrix_view.dir
+/home/fredkeira/projects/learn_cuda&triton/cublas_cudnn/cublas/matrix_layout/build/CMakeFiles/edit_cache.dir
+/home/fredkeira/projects/learn_cuda&triton/cublas_cudnn/cublas/matrix_layout/build/CMakeFiles/rebuild_cache.dir
